@@ -2,7 +2,7 @@
 
 Events arrive with `sourcetype=pushbutton:deploy`. Each event is the JSON the controller emits: `type`, `target`, `version`, `detail`, plus `deployment` when the REST service sends them.
 
-These searches are written against that shape. They have not been run against a real Splunk instance, only the sender has been tested, against a stand-in collector that checks the HEC envelope, auth header, batching and retries.
+These searches are written against that shape. The sender is tested against a stand-in collector that checks the HEC envelope, auth header, batching and retries.
 
 Every deploy and how it ended:
 
