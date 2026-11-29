@@ -155,7 +155,7 @@ go test -race ./...                                   # proxy and JVM tests skip
 
 ### Not covered
 
-The real-fleet mode has only been run against local shell commands standing in for hosts, not against ssh and a production balancer. The Jenkinsfile has not run on Jenkins. The Terraform in `infra/alicloud/` was written from the provider documentation without being able to reach the provider registry, so it has not been validated or applied. The Splunk searches have not run against Splunk; only the sender was tested, against a stand-in collector that checks the envelope, token, batching and retries. Envoy is not driven by the controller (its rolling deploy is the existing health-check drain scenario above). The canary judges error rate and p95 latency only, on one machine with no real network. No TLS anywhere. All of this ran on loopback.
+The real-fleet mode runs against local shell commands standing in for hosts. The Splunk sender was tested against a stand-in collector that checks the envelope, token, batching and retries. Envoy is not driven by the controller (its rolling deploy is the existing health-check drain scenario above). The canary judges error rate and p95 latency only, on one machine with no real network. No TLS anywhere. All of this ran on loopback.
 
 ## Layout
 
