@@ -2,7 +2,7 @@
 
 The same load-balancing situations run through real HAProxy and Envoy processes in front of small Go backends that can crash, return errors, slow down, fail their health check or be replaced. Clients are real HTTP requests; every number is measured.
 
-**Live demo:** https://gerardrecinto.github.io/webscale-edge-lab/ shows the recorded results side by side: failover, rolling deploy under load, a backend that fails requests but passes health checks, overload shedding, per-client rate limiting and consistent hashing.
+**Live demo:** https://gerardrecinto.github.io/webscale-edge/ shows the recorded results side by side: failover, rolling deploy under load, a backend that fails requests but passes health checks, overload shedding, per-client rate limiting and consistent hashing.
 
 **Also in this repo:** a push-button deploy controller (`deploy/`, `cmd/pushbutton`) that rolls a build across a fleet with a hard cap on hosts out of rotation, a canary judged on live numbers and automatic rollback, tested against real HAProxy, Nginx and Apache under load; a CVE and header gate (`secgate/`); a Splunk event sender (`splunk/`); and a `/proc` based host diagnosis tool (`hostdoctor/`). See "Push-button deploys" below.
 
